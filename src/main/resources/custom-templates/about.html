@@ -2,7 +2,7 @@
 <html xmlns:th="http://www.thymeleaf.org">
 <head>
     <meta charset="UTF-8">
-    <title>About - Custom ViewResolver Demo</title>
+    <title>About Me</title>
     <style>
         body {
             font-family: Arial, sans-serif;
@@ -22,9 +22,8 @@
 </head>
 <body>
     <div class="container">
-        <h1>About Us</h1>
-        <p><strong>Testing Multi-Path Resolution:</strong></p>
-        <p>หน้าเว็บนี้สร้างขึ้นเพื่อทดสอบข้อ 14 (ส่วนต่อยอด) เพื่อยืนยันว่า Custom ViewResolver สามารถค้นหาและโหลด View หลายๆ หน้าจากไดเรกทอรี <code>custom-templates/</code> ได้ถูกต้องเรียบร้อยครับ</p>
+        <h1>About Me</h1>
+        <p th:text="${info}">ชื่อ นางสาวสุนารัตน์ บุษบงค์ รหัส 633020425-5</p>
     </div>
 </body>
 </html>

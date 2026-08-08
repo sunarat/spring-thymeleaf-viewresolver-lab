@@ -5,6 +5,6 @@
     <title>Custom ViewResolver Demo</title>
 </head>
 <body>
-    <h1 th:text="${message}">Hello from Thymeleaf with a custom ViewResolver!</h1>
+    <h1 th:text="${message} + ' (studentId ' + ${studentId} + ')'"></h1>
 </body>
 </html>
